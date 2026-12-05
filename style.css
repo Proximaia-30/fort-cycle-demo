@@ -31,3 +31,4 @@
 .feat figure{margin:0}
 .feat img{width:100%;border-radius:18px;display:block}
 .feat figcaption{font-size:12px;opacity:.55;margin-top:8px}
+@media(max-width:700px){.hero .bg img{top:10%;height:52%;clip-path:inset(0 0 15% 0);box-shadow:none}}
